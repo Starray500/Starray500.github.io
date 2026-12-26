@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import {
   SiCss,
+  SiDocker,
   SiExpress,
   SiGit,
   SiGithub,
@@ -78,4 +79,5 @@ export const skillCategories = [
 export const currentlyLearning = [
   { name: 'AI benchmarking', icon: BrainCircuit, brand: '#818CF8' },
   { name: 'Cybersecurity', icon: ShieldCheck, brand: '#4ADE80' },
+  { name: 'Docker', icon: SiDocker, brand: '#2496ED' },
 ];
