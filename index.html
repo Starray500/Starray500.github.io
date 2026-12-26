@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Apply the saved theme before first paint to avoid a flash of the wrong theme. Dark is the default. -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') !== 'light')
+            document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <title>Olalere Noah Olayide (Starray) — Software Engineer</title>
+    <meta
+      name="description"
+      content="Software engineer building scalable, accessible web applications with React, Node.js and modern tooling. Explore featured projects, experience and ways to get in touch."
+    />
+    <meta name="author" content="Olalere Noah Olayide" />
+    <link rel="canonical" href="https://starray500.github.io/" />
+    <meta name="theme-color" content="#0B0F19" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Starray — Olalere Noah Olayide" />
+    <meta property="og:title" content="Olalere Noah Olayide — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software engineer building scalable, accessible web applications. Explore featured projects, experience and ways to get in touch."
+    />
+    <meta property="og:url" content="https://starray500.github.io/" />
+    <meta property="og:image" content="https://starray500.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Olalere Noah Olayide — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Software engineer building scalable, accessible web applications."
+    />
+    <meta name="twitter:image" content="https://starray500.github.io/og-image.png" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Olalere Noah Olayide",
+        "alternateName": "Starray",
+        "jobTitle": "Software Engineer",
+        "url": "https://starray500.github.io",
+        "sameAs": [
+          "https://github.com/Starray500",
+          "https://www.linkedin.com/in/olalere-noah-1a58b03aa/"
+        ],
+        "address": { "@type": "PostalAddress", "addressCountry": "NG" },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Federal University of Technology, Akure"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CXq_iecU.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-lnqFTIbl.css">
+  </head>
+  <body>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui, sans-serif">
+        This portfolio needs JavaScript enabled to display properly.
+      </p>
+    </noscript>
+    <div id="root"></div>
+  </body>
+</html>

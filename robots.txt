@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: replace with your domain
+Sitemap: https://starray500.github.io/sitemap.xml
