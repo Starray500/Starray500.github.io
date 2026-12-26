@@ -89,9 +89,7 @@ export default function ContactForm() {
         >
           Thanks, {sentTo}! Your message is on its way.
         </h3>
-        <p className="mt-3 max-w-sm text-muted">
-          I&apos;ll get back to you soon — {profile.responseTime.toLowerCase()}.
-        </p>
+        <p className="mt-3 max-w-sm text-muted">I&apos;ll get back to you as soon as I can.</p>
         <Button
           variant="secondary"
           icon={RotateCcw}

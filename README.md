@@ -29,24 +29,25 @@ npm run dev             # http://localhost:5173
 | `npm run preview` | Serve the production build locally            |
 | `npm run lint`    | Lint with oxlint (warnings fail)              |
 | `npm run format`  | Format with Prettier (sorts Tailwind classes) |
+| `npm run deploy`  | Lint, build and publish to GitHub Pages       |
 
 ## Personalize it
 
 Search the project for `TODO: replace`. Every placeholder is marked.
 
-| To change…                                                                       | Edit                                                                                                    |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| Name, headline, intro, bio, goals, stats, email, location, socials, availability | `src/data/profile.js`                                                                                   |
-| Nav links                                                                        | `src/data/navigation.js`                                                                                |
-| Skills and "currently learning"                                                  | `src/data/skills.js`                                                                                    |
-| Projects                                                                         | `src/data/projects.js` + screenshots in `public/images/projects/`                                       |
-| Work history                                                                     | `src/data/experience.js`                                                                                |
-| Education and certifications                                                     | `src/data/education.js`                                                                                 |
-| CV                                                                               | Replace `public/cv/Olalere-Noah-Olayide-CV.pdf` (update `profile.cvUrl` if you rename it)               |
-| Profile photo                                                                    | Add e.g. `public/images/profile.webp` and set `profile.image` (or keep `null` for the code-card visual) |
-| Colors and fonts                                                                 | Tokens at the top of `src/styles/index.css`                                                             |
-| Page title, description, social cards, JSON-LD                                   | `index.html`                                                                                            |
-| Domain                                                                           | `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`                              |
+| To change…                                                                       | Edit                                                                                                                                              |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Name, headline, intro, bio, goals, stats, email, location, socials, availability | `src/data/profile.js`                                                                                                                             |
+| Nav links                                                                        | `src/data/navigation.js`                                                                                                                          |
+| Skills and "currently learning"                                                  | `src/data/skills.js`                                                                                                                              |
+| Projects                                                                         | `src/data/projects.js` + screenshots in `public/images/projects/`                                                                                 |
+| Work history                                                                     | `src/data/experience.js`                                                                                                                          |
+| Education and certifications                                                     | `src/data/education.js`                                                                                                                           |
+| CV                                                                               | Put the PDF in `public/cv/` and set `profile.cvUrl` (e.g. `/cv/Olalere-Noah-Olayide-CV.pdf`). While it is empty the Download CV button is hidden. |
+| Profile photo                                                                    | Add e.g. `public/images/profile.webp` and set `profile.image` (or keep `null` for the code-card visual)                                           |
+| Colors and fonts                                                                 | Tokens at the top of `src/styles/index.css`                                                                                                       |
+| Page title, description, social cards, JSON-LD                                   | `index.html`                                                                                                                                      |
+| Domain                                                                           | `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`                                                                        |
 
 **Project screenshots:** set `image: '/images/projects/name.webp'` (1600×1000 WebP works well). While `image` is `null`, a generated preview in the project's accent colors is shown. Empty `liveUrl`/`repoUrl` values render as "coming soon" buttons instead of dead links.
 
@@ -62,19 +63,19 @@ Without a key, the form shows a friendly error with a mailto link. To use a diff
 
 ## Deploy
 
-The site is published to **GitHub Pages** at https://starray500.github.io by
-`.github/workflows/deploy.yml`, which lints, builds and deploys on every push to `main`.
+The site is published to **GitHub Pages** at https://starray500.github.io from the `gh-pages`
+branch of the `Starray500.github.io` repository.
 
-One-time setup (in the `Starray500.github.io` repository on GitHub):
+```sh
+npm run deploy   # lint, build with the key from .env, and push dist/ to the gh-pages branch
+```
 
-1. **Settings → Pages → Build and deployment → Source:** GitHub Actions.
-2. **Settings → Secrets and variables → Actions → New repository secret:**
-   `VITE_WEB3FORMS_KEY` = your Web3Forms access key.
-
-To publish a change, commit and push to `main`. The new version is live a minute or two later.
+The contact form key is read from `.env` (`VITE_WEB3FORMS_KEY=...`) at build time; `.env` is never
+committed. Commit and push your source to `main` as usual, and run `npm run deploy` whenever you want
+the live site updated.
 
 If you move to a custom domain, replace every `https://starray500.github.io` (canonical, Open Graph and
-JSON-LD in `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`) and push.
+JSON-LD in `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`) and deploy again.
 
 ## Project structure
 

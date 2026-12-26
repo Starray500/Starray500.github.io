@@ -135,9 +135,11 @@ export default function Contact() {
             <ContactRow icon={MapPin} label="Location">
               {profile.location} <span className="text-muted">({profile.timezone})</span>
             </ContactRow>
-            <ContactRow icon={Clock} label="Response time">
-              {profile.responseTime}
-            </ContactRow>
+            {profile.responseTime && (
+              <ContactRow icon={Clock} label="Response time">
+                {profile.responseTime}
+              </ContactRow>
+            )}
           </ul>
         </Reveal>
 

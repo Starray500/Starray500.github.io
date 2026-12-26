@@ -25,8 +25,8 @@ export const profile = {
   email: 'olalerenoah390@gmail.com',
   location: 'Nigeria',
   timezone: 'GMT+1',
-  responseTime: 'Usually replies within 24 hours',
-  cvUrl: '/cv/Olalere-Noah-Olayide-CV.pdf', // TODO: placeholder PDF in public/cv/. Set to '' to hide the Download CV button.
+  responseTime: '', // e.g. 'Usually replies within 2 days'. Empty hides the Response time row.
+  cvUrl: '', // e.g. '/cv/Olalere-Noah-Olayide-CV.pdf' once the PDF is in public/cv/. Empty hides the Download CV button.
   image: null, // TODO: e.g. '/images/profile.webp' — null shows the code-card visual instead
   coreStack: ['React', 'Node.js', 'PostgreSQL'],
   focus: 'full-stack web apps', // shown in the hero code card
