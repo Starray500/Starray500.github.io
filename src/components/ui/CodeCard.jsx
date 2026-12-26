@@ -54,7 +54,7 @@ function buildLines(profile) {
       ['pn', '  '],
       ['key', 'focus'],
       ['pn', ': '],
-      ['str', str('scalable, accessible apps')],
+      ['str', str(profile.focus)],
       ['pn', ','],
     ],
     [
@@ -126,7 +126,7 @@ export default function CodeCard({ profile }) {
       </div>
       <div className="absolute -bottom-5 -left-3 hidden animate-float items-center gap-2 rounded-xl border border-border bg-surface/90 px-3 py-2 text-xs font-medium text-text shadow-xl backdrop-blur [animation-delay:-3s] md:flex">
         <CircleCheck className="size-4 text-success" />
-        Clean, tested, accessible
+        Clean, maintainable code
       </div>
     </div>
   );

@@ -1,22 +1,26 @@
-import { Database, MonitorSmartphone, Network, Server, Wrench } from 'lucide-react';
+import {
+  BrainCircuit,
+  Database,
+  MonitorSmartphone,
+  Network,
+  Server,
+  ShieldCheck,
+  Wrench,
+} from 'lucide-react';
 import {
   SiCss,
-  SiDocker,
   SiExpress,
-  SiFigma,
   SiGit,
   SiGithub,
   SiHtml5,
   SiJavascript,
   SiMongodb,
   SiMysql,
-  SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
   SiPostman,
   SiReact,
   SiTailwindcss,
-  SiTypescript,
 } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
 
@@ -66,14 +70,12 @@ export const skillCategories = [
       { name: 'GitHub', icon: SiGithub, brand: null },
       { name: 'VS Code', icon: VscVscode, brand: '#3B9EEA' },
       { name: 'Postman', icon: SiPostman, brand: '#FF6C37' },
-      { name: 'Figma', icon: SiFigma, brand: '#F24E1E' },
     ],
   },
 ];
 
-// TODO: update with what you're learning right now
+// Areas you're learning now (from your career goals)
 export const currentlyLearning = [
-  { name: 'TypeScript', icon: SiTypescript, brand: '#3178C6' },
-  { name: 'Docker', icon: SiDocker, brand: '#2496ED' },
-  { name: 'Next.js', icon: SiNextdotjs, brand: null },
+  { name: 'AI benchmarking', icon: BrainCircuit, brand: '#818CF8' },
+  { name: 'Cybersecurity', icon: ShieldCheck, brand: '#4ADE80' },
 ];
