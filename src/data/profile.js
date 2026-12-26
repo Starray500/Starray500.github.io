@@ -22,7 +22,7 @@ export const profile = {
   // status: 'available' | 'limited' | 'unavailable'
   availability: { status: 'unavailable', label: 'Not available for new work right now' },
 
-  email: 'olalerenoah4@gmail.com',
+  email: 'olalerenoah390@gmail.com',
   location: 'Nigeria',
   timezone: 'GMT+1',
   responseTime: 'Usually replies within 24 hours',
