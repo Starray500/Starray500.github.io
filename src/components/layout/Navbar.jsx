@@ -83,18 +83,21 @@ export default function Navbar() {
 
           <div className="flex items-center gap-2 sm:gap-3">
             <ThemeToggle />
-            {/* Visibility lives on a wrapper so it can't conflict with the Button's own display class. */}
-            <div className="hidden sm:block">
-              <Button
-                href={profile.cvUrl}
-                download
-                size="sm"
-                icon={Download}
-                iconClassName="group-hover:translate-y-0.5"
-              >
-                Download CV
-              </Button>
-            </div>
+            {/* Visibility lives on a wrapper so it can't conflict with the Button's own display class.
+                No cvUrl, no button. */}
+            {profile.cvUrl && (
+              <div className="hidden sm:block">
+                <Button
+                  href={profile.cvUrl}
+                  download
+                  size="sm"
+                  icon={Download}
+                  iconClassName="group-hover:translate-y-0.5"
+                >
+                  Download CV
+                </Button>
+              </div>
+            )}
             <button
               ref={menuButtonRef}
               type="button"

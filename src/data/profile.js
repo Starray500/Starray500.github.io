@@ -26,11 +26,11 @@ export const profile = {
   location: 'Nigeria',
   timezone: 'GMT+1',
   responseTime: 'Usually replies within 24 hours',
-  cvUrl: '/cv/Olalere-Noah-Olayide-CV.pdf', // TODO: replace the placeholder PDF in public/cv/ with your real CV
+  cvUrl: '/cv/Olalere-Noah-Olayide-CV.pdf', // TODO: placeholder PDF in public/cv/. Set to '' to hide the Download CV button.
   image: null, // TODO: e.g. '/images/profile.webp' — null shows the code-card visual instead
   coreStack: ['React', 'Node.js', 'PostgreSQL'],
   focus: 'full-stack web apps', // shown in the hero code card
-  siteUrl: 'https://yourdomain.com', // TODO: replace
+  siteUrl: 'https://starray500.github.io',
 
   socials: [
     {

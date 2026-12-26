@@ -62,10 +62,19 @@ Without a key, the form shows a friendly error with a mailto link. To use a diff
 
 ## Deploy
 
-**Vercel:** import the repo (Vite is auto-detected: build `npm run build`, output `dist`), add `VITE_WEB3FORMS_KEY`, deploy.
-**Netlify:** build command `npm run build`, publish directory `dist`, same environment variable.
+The site is published to **GitHub Pages** at https://starray500.github.io by
+`.github/workflows/deploy.yml`, which lints, builds and deploys on every push to `main`.
 
-After adding a custom domain, replace every `https://yourdomain.com` (see the table above) and redeploy.
+One-time setup (in the `Starray500.github.io` repository on GitHub):
+
+1. **Settings → Pages → Build and deployment → Source:** GitHub Actions.
+2. **Settings → Secrets and variables → Actions → New repository secret:**
+   `VITE_WEB3FORMS_KEY` = your Web3Forms access key.
+
+To publish a change, commit and push to `main`. The new version is live a minute or two later.
+
+If you move to a custom domain, replace every `https://starray500.github.io` (canonical, Open Graph and
+JSON-LD in `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`) and push.
 
 ## Project structure
 

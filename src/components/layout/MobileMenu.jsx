@@ -132,16 +132,18 @@ export default function MobileMenu({ open, onClose, active, returnFocusRef }) {
         </nav>
 
         <div className="mt-auto space-y-6 p-5">
-          <Button
-            href={profile.cvUrl}
-            download
-            icon={Download}
-            size="lg"
-            className="w-full"
-            onClick={navigate}
-          >
-            Download CV
-          </Button>
+          {profile.cvUrl && (
+            <Button
+              href={profile.cvUrl}
+              download
+              icon={Download}
+              size="lg"
+              className="w-full"
+              onClick={navigate}
+            >
+              Download CV
+            </Button>
+          )}
           <div className="flex items-center justify-between">
             <div className="flex gap-2">
               {profile.socials.map((s) => (
