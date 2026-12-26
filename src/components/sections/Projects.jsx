@@ -48,8 +48,8 @@ export default function Projects() {
         id="projects-heading"
         index="03"
         eyebrow="Featured projects"
-        title="Selected work, built end to end."
-        description="A few projects that show how I approach product thinking, architecture and polish — from the database to the last pixel."
+        title="Selected work from my GitHub."
+        description="From AI tools that run privately on your own computer to interactive React apps and fast, framework-free pages."
       />
 
       <Reveal className="mb-8 space-y-4">

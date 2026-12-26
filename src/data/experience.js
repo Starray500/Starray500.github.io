@@ -1,71 +1,47 @@
 /**
  * Work history, newest first.
- * type: 'Full-time' | 'Part-time' | 'Internship' | 'Freelance' | 'Personal Project' | 'Learning'
+ * type: 'Full-time' | 'Part-time' | 'Contract' | 'Internship' | 'Freelance' | 'Personal Project' | 'Learning'
  * Dates are 'YYYY-MM'. Use end: null for a current role ("Present").
- *
- * No professional experience yet? Use 'Personal Project' or 'Learning' entries instead —
- * e.g. self-directed training, open-source contributions or volunteer builds.
+ * Leave start empty ('') to hide the dates for an entry.
+ * duration is optional: it replaces the length worked out from the dates (useful for short projects).
+ * achievements and tech are optional: empty lists are not shown.
  */
-// TODO: replace every entry below with your own experience
 export const experience = [
   {
-    id: 'current-role',
-    role: 'Software Engineer',
-    company: 'Company Name',
-    companyUrl: '',
-    type: 'Full-time',
-    start: '2024-03',
+    id: 'shipd',
+    role: 'AI Training Contributor',
+    company: 'Shipd by Datacurve',
+    companyUrl: 'https://shipd.ai',
+    type: 'Contract',
+    start: '2025-04',
     end: null,
     location: 'Remote',
     summary:
-      'Building and scaling customer-facing features for a SaaS platform used by thousands of businesses.',
+      'Contributor on Shipd, the platform where Datacurve works with engineers to build training data for frontier AI models in software engineering and data science.',
     responsibilities: [
-      'Ship full-stack features with React, Node.js and PostgreSQL, from design through to production.',
-      'Design REST APIs and database schemas with performance and maintainability in mind.',
-      'Review pull requests and mentor junior developers on testing and code quality.',
+      'Solve real software engineering challenges ("quests") that become training data for AI models.',
+      'Submit solutions that meet strict review standards for correctness and code quality.',
     ],
-    achievements: [
-      'Cut average page load time by 40% through code-splitting and query optimisation.',
-      'Led the migration of a legacy module to a modern React architecture with zero downtime.',
-    ],
-    tech: ['React', 'Node.js', 'PostgreSQL', 'Tailwind CSS'],
+    achievements: [],
+    tech: [],
   },
   {
-    id: 'freelance',
-    role: 'Freelance Full-Stack Developer',
-    company: 'Self-employed',
-    companyUrl: '',
-    type: 'Freelance',
-    start: '2022-07',
-    end: '2024-02',
+    id: 'mercor',
+    role: 'AI Training Contributor',
+    company: 'Mercor',
+    companyUrl: 'https://www.mercor.com',
+    type: 'Contract',
+    start: '2026-12',
+    end: '2026-12',
+    duration: '1 week',
     location: 'Remote',
     summary:
-      'Designed and built websites and web apps for small businesses, startups and non-profits.',
+      'Worked on a week-long AI training project through Mercor, which connects skilled professionals with leading AI labs to train and evaluate AI models.',
     responsibilities: [
-      'Turned client goals into scoped, estimated plans and delivered in weekly iterations.',
-      'Built responsive React frontends and Node.js/Express backends with MongoDB.',
-      'Handled deployment, domains, analytics and ongoing maintenance.',
+      'Create and review high-quality data that helps AI models give more accurate, useful answers.',
+      'Follow detailed project guidelines and quality standards on every task.',
     ],
-    achievements: [
-      'Delivered 10+ projects on time and on budget, with a 5-star average client rating.',
-    ],
-    tech: ['React', 'Express', 'MongoDB', 'Figma'],
-  },
-  {
-    id: 'internship',
-    role: 'Software Engineering Intern',
-    company: 'Company Name',
-    companyUrl: '',
-    type: 'Internship',
-    start: '2022-01',
-    end: '2022-06',
-    location: 'Your City, Country',
-    summary: 'Joined a product team building internal tools for operations staff.',
-    responsibilities: [
-      'Built reusable UI components and wrote unit tests for a shared component library.',
-      'Fixed bugs and improved accessibility across the internal dashboard.',
-    ],
-    achievements: ['Built a reporting feature that saved the operations team ~6 hours per week.'],
-    tech: ['JavaScript', 'React', 'MySQL', 'Git'],
+    achievements: [],
+    tech: [],
   },
 ];

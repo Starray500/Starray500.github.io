@@ -1,56 +1,21 @@
-// TODO: replace every entry below with your own education and certifications
-
+/**
+ * Years are 'YYYY'. Leave start and end empty ('') to hide the years.
+ */
 export const education = [
   {
-    id: 'degree',
-    institution: 'University Name',
-    qualification: 'B.Sc.',
-    field: 'Computer Science',
-    start: '2018',
-    end: '2022',
+    id: 'futa',
+    institution: 'Federal University of Technology, Akure (FUTA)',
+    qualification: 'B.Eng.',
+    field: 'Electrical and Electronics Engineering',
+    start: '2019',
+    end: '2026',
     details:
-      'Graduated with First Class Honours. Final-year project: a real-time collaborative code editor built with React and WebSockets.',
-  },
-  {
-    id: 'bootcamp',
-    institution: 'Online Academy Name',
-    qualification: 'Professional Program',
-    field: 'Full-Stack Web Development',
-    start: '2021',
-    end: '2021',
-    details:
-      'An intensive, project-based program covering modern JavaScript, React, Node.js, databases and deployment.',
+      'Where I found software engineering: I started building for the web during my 400 level, alongside my engineering studies.',
   },
 ];
 
-/** Leave credentialUrl empty ('') to hide the "View credential" link. */
-export const certifications = [
-  {
-    id: 'aws-ccp',
-    name: 'AWS Certified Cloud Practitioner',
-    issuer: 'Amazon Web Services',
-    year: '2024',
-    credentialUrl: '',
-  },
-  {
-    id: 'meta-fe',
-    name: 'Meta Front-End Developer Professional Certificate',
-    issuer: 'Coursera',
-    year: '2023',
-    credentialUrl: '',
-  },
-  {
-    id: 'mongodb-node',
-    name: 'MongoDB Node.js Developer Path',
-    issuer: 'MongoDB University',
-    year: '2023',
-    credentialUrl: '',
-  },
-  {
-    id: 'fcc-js',
-    name: 'JavaScript Algorithms and Data Structures',
-    issuer: 'freeCodeCamp',
-    year: '2022',
-    credentialUrl: '',
-  },
-];
+/**
+ * Certifications and courses. The block is hidden while this list is empty.
+ * Leave credentialUrl empty ('') to hide the "View credential" link.
+ */
+export const certifications = [];

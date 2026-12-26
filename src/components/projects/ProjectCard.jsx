@@ -26,7 +26,7 @@ export default function ProjectCard({ project, style }) {
     >
       <div className="relative aspect-[16/10] overflow-hidden border-b border-border">
         <ProjectImage project={project} />
-        <Badge tone="glass" className="absolute top-4 left-4">
+        <Badge tone="glass" className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4">
           {project.category}
         </Badge>
       </div>

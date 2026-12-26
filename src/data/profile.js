@@ -49,9 +49,9 @@ export const profile = {
   ],
 
   bio: [
-    "I'm a full-stack web developer based in Nigeria. My journey into software engineering began during my 400 level at the Federal University of Technology, Akure (FUTA), and I've been building for the web ever since.",
+    "I'm a full-stack web developer based in Nigeria, with a degree in Electrical and Electronics Engineering from the Federal University of Technology, Akure (FUTA). I started writing software during my 400 level and have been building for the web ever since.",
     'I enjoy working across the whole stack: crafting responsive interfaces with React and Tailwind CSS, and building the APIs and databases behind them with Node.js, Express, MongoDB, PostgreSQL and MySQL. Seeing both sides helps me build features that work well end to end.',
-    "I care about clean, readable code that is easy to maintain and extend, and I'm always learning beyond web development, especially in AI and security.",
+    "I care about clean, readable code that is easy to maintain and extend. I also contribute to AI training platforms, Shipd by Datacurve and Mercor, and I'm always learning more about AI and security.",
   ],
   goals:
     "I'm growing toward AI benchmarking and cybersecurity: measuring how well AI systems really perform, and building software that stays secure.",

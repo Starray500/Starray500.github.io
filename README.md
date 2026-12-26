@@ -50,7 +50,7 @@ Search the project for `TODO: replace`. Every placeholder is marked.
 
 **Project screenshots:** set `image: '/images/projects/name.webp'` (1600×1000 WebP works well). While `image` is `null`, a generated preview in the project's accent colors is shown. Empty `liveUrl`/`repoUrl` values render as "coming soon" buttons instead of dead links.
 
-**No professional experience yet?** Use `type: 'Personal Project'` or `'Learning'` entries in `experience.js`. The timeline works the same way.
+**Experience and education dates:** leave `start` empty (`''`) to hide an entry's dates. The timeline drops its date column while no entry has dates, empty `achievements`/`tech` lists are not shown, and the certifications block is hidden while `certifications` is empty.
 
 ## Contact form setup
 
