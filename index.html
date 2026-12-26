@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Apply the saved theme before first paint to avoid a flash of the wrong theme. Dark is the default. -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') !== 'light')
+            document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- TODO: replace "Your Name" and every https://yourdomain.com URL below -->
+    <title>Your Name — Software Engineer</title>
+    <meta
+      name="description"
+      content="Software engineer building scalable, accessible web applications with React, Node.js and modern tooling. Explore featured projects, experience and ways to get in touch."
+    />
+    <meta name="author" content="Your Name" />
+    <link rel="canonical" href="https://yourdomain.com/" />
+    <meta name="theme-color" content="#0B0F19" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Your Name — Portfolio" />
+    <meta property="og:title" content="Your Name — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software engineer building scalable, accessible web applications. Explore featured projects, experience and ways to get in touch."
+    />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:image" content="https://yourdomain.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Your Name — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Software engineer building scalable, accessible web applications."
+    />
+    <meta name="twitter:image" content="https://yourdomain.com/og-image.png" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Your Name",
+        "jobTitle": "Software Engineer",
+        "url": "https://yourdomain.com",
+        "sameAs": ["https://github.com/", "https://www.linkedin.com/", "https://x.com/"]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui, sans-serif">
+        This portfolio needs JavaScript enabled to display properly.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
