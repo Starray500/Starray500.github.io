@@ -9,11 +9,10 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 208 >>
+<< /Length 141 >>
 stream
 BT /F1 24 Tf 72 720 Td (Placeholder CV) Tj ET
-BT /F1 12 Tf 72 688 Td (Replace public/cv/Your-Name-CV.pdf with your own CV) Tj ET
-BT /F1 12 Tf 72 656 Td (and update profile.cvUrl in src/data/profile.js.) Tj ET
+BT /F1 12 Tf 72 688 Td (Replace public/cv/Olalere-Noah-Olayide-CV.pdf with your real CV.) Tj ET
 endstream
 endobj
 5 0 obj
@@ -26,9 +25,9 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000241 00000 n 
-0000000500 00000 n 
+0000000433 00000 n 
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-570
+503
 %%EOF

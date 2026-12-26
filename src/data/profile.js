@@ -1,13 +1,14 @@
 import { Accessibility, BookOpen, Layers, Rocket } from 'lucide-react';
-import { FaGithub, FaLinkedin, FaXTwitter } from 'react-icons/fa6';
+import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 
 /**
  * Everything personal lives here. Search for `TODO: replace` and swap in your own details.
  * Components read from this file — never hard-code personal content in a component.
  */
 export const profile = {
-  name: 'Your Name', // TODO: replace
-  initials: 'YN', // TODO: replace
+  name: 'Olalere Noah Olayide',
+  brand: 'Starray', // logo wordmark (shown in capitals)
+  initials: 'S', // letter in the logo badge
   role: 'Software Engineer',
   tagline: 'Building scalable, accessible products people love to use.',
 
@@ -19,27 +20,31 @@ export const profile = {
     'I design and build fast, accessible and scalable web applications — from polished interfaces to reliable APIs — with a focus on clean code and real-world impact.',
 
   // status: 'available' | 'limited' | 'unavailable'
-  availability: { status: 'available', label: 'Available for Opportunities' },
+  availability: { status: 'unavailable', label: 'Not available for new work right now' },
 
-  email: 'you@example.com', // TODO: replace
-  location: 'Your City, Country', // TODO: replace
-  timezone: 'GMT+1', // TODO: replace
+  email: 'olalerenoah4@gmail.com',
+  location: 'Nigeria',
+  timezone: 'GMT+1',
   responseTime: 'Usually replies within 24 hours',
-  cvUrl: '/cv/Your-Name-CV.pdf', // TODO: replace the PDF in public/cv/ and update this path
+  cvUrl: '/cv/Olalere-Noah-Olayide-CV.pdf', // TODO: replace the placeholder PDF in public/cv/ with your real CV
   image: null, // TODO: e.g. '/images/profile.webp' — null shows the code-card visual instead
   coreStack: ['React', 'Node.js', 'PostgreSQL'],
   siteUrl: 'https://yourdomain.com', // TODO: replace
 
   socials: [
-    // TODO: replace each url and handle with your own profiles
-    { label: 'GitHub', handle: '@yourusername', url: 'https://github.com/', icon: FaGithub },
+    {
+      label: 'GitHub',
+      handle: '@Starray500',
+      url: 'https://github.com/Starray500',
+      icon: FaGithub,
+    },
     {
       label: 'LinkedIn',
-      handle: 'in/yourusername',
-      url: 'https://www.linkedin.com/',
+      handle: 'in/olalere-noah',
+      url: 'https://www.linkedin.com/in/olalere-noah-1a58b03aa/',
       icon: FaLinkedin,
     },
-    { label: 'X (Twitter)', handle: '@yourusername', url: 'https://x.com/', icon: FaXTwitter },
+    // Add more as { label, handle, url, icon } — e.g. X: import { FaXTwitter } from 'react-icons/fa6'
   ],
 
   // TODO: replace with your own story (3 short paragraphs work best)

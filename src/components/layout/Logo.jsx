@@ -1,7 +1,7 @@
 import { profile } from '../../data/profile.js';
 import { cn } from '../../lib/cn.js';
 
-export default function Logo({ showName = true, className, onClick }) {
+export default function Logo({ showWordmark = true, className, onClick }) {
   return (
     <a
       href="#home"
@@ -17,11 +17,11 @@ export default function Logo({ showName = true, className, onClick }) {
       {/* Accessible name comes from the visible text, plus a screen-reader-only hint. */}
       <span
         className={cn(
-          'font-display text-base font-semibold tracking-tight whitespace-nowrap text-text',
-          !showName && 'sr-only',
+          'font-display text-base font-bold tracking-[0.18em] whitespace-nowrap text-text uppercase',
+          !showWordmark && 'sr-only',
         )}
       >
-        {profile.name}
+        {profile.brand}
       </span>
       <span className="sr-only">, back to top</span>
     </a>

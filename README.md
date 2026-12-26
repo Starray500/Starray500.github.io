@@ -22,31 +22,31 @@ cp .env.example .env    # then add your Web3Forms key (see below)
 npm run dev             # http://localhost:5173
 ```
 
-| Script | What it does |
-|---|---|
-| `npm run dev` | Start the dev server |
-| `npm run build` | Production build to `dist/` |
-| `npm run preview` | Serve the production build locally |
-| `npm run lint` | Lint with oxlint (warnings fail) |
-| `npm run format` | Format with Prettier (sorts Tailwind classes) |
+| Script            | What it does                                  |
+| ----------------- | --------------------------------------------- |
+| `npm run dev`     | Start the dev server                          |
+| `npm run build`   | Production build to `dist/`                   |
+| `npm run preview` | Serve the production build locally            |
+| `npm run lint`    | Lint with oxlint (warnings fail)              |
+| `npm run format`  | Format with Prettier (sorts Tailwind classes) |
 
 ## Personalize it
 
 Search the project for `TODO: replace`. Every placeholder is marked.
 
-| To change… | Edit |
-|---|---|
-| Name, headline, intro, bio, goals, stats, email, location, socials, availability | `src/data/profile.js` |
-| Nav links | `src/data/navigation.js` |
-| Skills and "currently learning" | `src/data/skills.js` |
-| Projects | `src/data/projects.js` + screenshots in `public/images/projects/` |
-| Work history | `src/data/experience.js` |
-| Education and certifications | `src/data/education.js` |
-| CV | Replace `public/cv/Your-Name-CV.pdf` (update `profile.cvUrl` if you rename it) |
-| Profile photo | Add e.g. `public/images/profile.webp` and set `profile.image` (or keep `null` for the code-card visual) |
-| Colors and fonts | Tokens at the top of `src/styles/index.css` |
-| Page title, description, social cards, JSON-LD | `index.html` |
-| Domain | `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl` |
+| To change…                                                                       | Edit                                                                                                    |
+| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Name, headline, intro, bio, goals, stats, email, location, socials, availability | `src/data/profile.js`                                                                                   |
+| Nav links                                                                        | `src/data/navigation.js`                                                                                |
+| Skills and "currently learning"                                                  | `src/data/skills.js`                                                                                    |
+| Projects                                                                         | `src/data/projects.js` + screenshots in `public/images/projects/`                                       |
+| Work history                                                                     | `src/data/experience.js`                                                                                |
+| Education and certifications                                                     | `src/data/education.js`                                                                                 |
+| CV                                                                               | Replace `public/cv/Olalere-Noah-Olayide-CV.pdf` (update `profile.cvUrl` if you rename it)               |
+| Profile photo                                                                    | Add e.g. `public/images/profile.webp` and set `profile.image` (or keep `null` for the code-card visual) |
+| Colors and fonts                                                                 | Tokens at the top of `src/styles/index.css`                                                             |
+| Page title, description, social cards, JSON-LD                                   | `index.html`                                                                                            |
+| Domain                                                                           | `index.html`, `public/robots.txt`, `public/sitemap.xml`, `profile.siteUrl`                              |
 
 **Project screenshots:** set `image: '/images/projects/name.webp'` (1600×1000 WebP works well). While `image` is `null`, a generated preview in the project's accent colors is shown. Empty `liveUrl`/`repoUrl` values render as "coming soon" buttons instead of dead links.
 
@@ -55,7 +55,7 @@ Search the project for `TODO: replace`. Every placeholder is marked.
 ## Contact form setup
 
 1. Get a free access key at [web3forms.com](https://web3forms.com) using the email address you want messages sent to.
-2. Put it in `.env`: `VITE_WEB3FORMS_KEY=your-key`. This key is designed to be public in client code; it can only send email *to you*.
+2. Put it in `.env`: `VITE_WEB3FORMS_KEY=your-key`. This key is designed to be public in client code; it can only send email _to you_.
 3. Add the same variable in your hosting provider's environment settings.
 
 Without a key, the form shows a friendly error with a mailto link. To use a different provider (Formspree, EmailJS…), change only `src/lib/contact.js`.
